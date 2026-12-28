@@ -1,0 +1,53 @@
+name: Report a problem
+description: A mistake in the French, a text that does not fit, or an installation that fails.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        You can write in French or in English. / Vous pouvez écrire en français ou en anglais.
+
+        Please keep spoilers out of the title: other players read it.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is wrong?
+      options:
+        - A spelling or grammar mistake
+        - A sentence that sounds wrong or means something else
+        - A text that is cut or does not fit
+        - A text that is still in English
+        - The installation
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What do you see?
+      description: Copy the sentence as it is in the game, or tell us what happens.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you write instead?
+      description: Only if you have an idea.
+  - type: input
+    id: place
+    attributes:
+      label: Where is it?
+      description: The chapter and who is speaking, or the name of the menu.
+      placeholder: Prologue, in front of the station
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot
+      description: Drag your picture here. In Steam, F12 takes one.
+  - type: input
+    id: version
+    attributes:
+      label: Version of the patch
+      description: SteinsGatePatcher shows it under the name of the patch.
+      placeholder: 2.0.0
+    validations:
+      required: true
