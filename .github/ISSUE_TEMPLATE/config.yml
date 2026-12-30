@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: A problem with SteinsGatePatcher
+    url: https://github.com/retouching/SteinsGatePatcher/issues
+    about: If the program itself does not open or stops.
